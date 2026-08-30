@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# Fictional demonstration. Change only after a real operator approves launch.
+Sitemap: https://machi-days-japan-demo.netlify.app/sitemap.xml
